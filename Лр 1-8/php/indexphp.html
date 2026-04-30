@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Пример HTML страницы с регистрацией</title>
+
+    <!-- 1 СПОСОБ — внешний файл -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- 2 СПОСОБ — внутренняя таблица -->
+    <style>
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: gray;
+        }
+
+        /* демонстрация каскадности */
+        p {
+            color: black;
+        }
+
+        /* Стили для форм регистрации и авторизации */
+        .auth-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .auth-form {
+            flex: 1;
+            min-width: 250px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+            .auth-form h3 {
+                margin-top: 0;
+                color: #333;
+                border-bottom: 2px solid #0077ff;
+                display: inline-block;
+                padding-bottom: 5px;
+            }
+
+            .auth-form label {
+                display: block;
+                margin-top: 10px;
+                font-weight: bold;
+                color: #555;
+            }
+
+            .auth-form input {
+                width: 100%;
+                padding: 8px;
+                margin-top: 5px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+                box-sizing: border-box;
+            }
+
+            .auth-form button {
+                margin-top: 15px;
+                padding: 10px 20px;
+                background: #0077ff;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                font-size: 16px;
+            }
+
+                .auth-form button:hover {
+                    background: #0055cc;
+                }
+
+            .auth-form .reset-btn {
+                background: #ccc;
+                color: #333;
+                margin-left: 10px;
+            }
+
+                .auth-form .reset-btn:hover {
+                    background: #aaa;
+                }
+
+        hr {
+            margin: 30px 0;
+        }
+
+        /* Новый блок со ссылками на лабораторные работы */
+        .lab-links {
+            background: #e8f0fe;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+            .lab-links a {
+                text-decoration: none;
+                font-size: 18px;
+                color: #0055cc;
+                padding: 5px 10px;
+                border-radius: 5px;
+                transition: background 0.2s;
+            }
+
+                .lab-links a:hover {
+                    background: #0077ff;
+                    color: white;
+                }
+    </style>
+</head>
+
+<body id="top">
+    <h1 style="color: darkblue">Пример страницы со всеми тегами</h1>
+    <!-- 3 СПОСОБ — внутритеговый стиль -->
+    <!-- БЛОК ССЫЛОК НА ЗАДАНИЯ (Лабы 5-8) -->
+    <div class="lab-links">
+        <a href="idz5/z1/z1.html"> Лаба 5 — Задание 1 (z1)</a>
+        <a href="idz5/z2/z1.html"> Лаба 6 — Задание 2 (z2)</a>
+        <a href="idz5/z3/z1.html"> Лаба 7 — Задание 3 (z3)</a>
+        <a href="idz5/lab5/z4.html"> Лаба 8 — Задание 4 (z4)</a>
+    </div>
+
+    <h2>Якорная ссылка</h2>
+
+    <p>
+        <a href="#table-section">Перейти к таблице HTML тегов</a>
+    </p>
+
+    <hr />
+
+    <p>Это обычный текстовый абзац.</p>
+    <p><b>Жирный текст</b></p>
+    <p><i>Курсивный текст</i></p>
+    <p><u>Подчёркнутый текст</u></p>
+    <p style="text-decoration: line-through">Зачеркнутый текст</p>
+
+    <hr />
+
+    <h2>Списки</h2>
+
+    <h3>Маркированный список:</h3>
+
+    <ul>
+        <li>Первый пункт</li>
+        <li>Второй пункт</li>
+        <li>Третий пункт</li>
+    </ul>
+
+    <h3>Нумерованный список:</h3>
+
+    <ol>
+        <li>Шаг первый</li>
+        <li>Шаг второй</li>
+        <li>Шаг третий</li>
+    </ol>
+
+    <hr />
+
+    <h2>Картинка</h2>
+
+    <img src="photo/photo.jpg" alt="Пример изображения" />
+
+    <hr />
+
+    <h2>Гиперссылки</h2>
+
+    <p>
+        <a href="https://www.wikipedia.org" target="_blank">
+            Открыть Википедию
+        </a>
+    </p>
+
+    <p>
+        <a href="about.html">Перейти на другую страницу</a>
+    </p>
+
+    <hr />
+
+    <h2>Видео</h2>
+
+    <video width="400" controls>
+        <source src="sample.mp4" type="video/mp4" />
+    </video>
+
+    <hr />
+
+    <h2 id="table-section">Таблица HTML тегов</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Тег</th>
+            <th>Описание</th>
+            <th>Пример</th>
+        </tr>
+        <tr>
+            <td>&lt;p&gt;</td>
+            <td>Абзац текста</td>
+            <td>&lt;p&gt;Текст&lt;/p&gt;</td>
+        </tr>
+        <tr>
+            <td>&lt;a&gt;</td>
+            <td>Ссылка</td>
+            <td>&lt;a href=""&gt;Ссылка&lt;/a&gt;</td>
+        </tr>
+        <tr>
+            <td>&lt;img&gt;</td>
+            <td>Картинка</td>
+            <td>&lt;img src="img.jpg"&gt;</td>
+        </tr>
+    </table>
+
+    <hr />
+
+    <h2>Пользовательская форма</h2>
+
+    <form>
+        <label>Имя</label><br />
+        <input type="text" /><br /><br />
+
+        <label>Email</label><br />
+        <input type="email" /><br /><br />
+
+        <label>Пароль</label><br />
+        <input type="password" /><br /><br />
+
+        <label>Комментарий</label><br />
+        <textarea rows="4"></textarea><br /><br />
+
+        <input type="submit" value="Отправить" />
+        <input type="reset" value="Очистить" />
+    </form>
+
+    <!-- ДОБАВЛЕННЫЙ БЛОК: Регистрация и Авторизация -->
+    <hr />
+
+    <h2>Регистрация и Авторизация</h2>
+
+    <div class="auth-container">
+        <!-- Форма регистрации -->
+        <div class="auth-form">
+            <h3>📝 Регистрация</h3>
+            <form action="#" method="post">
+                <label for="reg-name">Имя пользователя:</label>
+                <input type="text" id="reg-name" name="reg-name" required />
+
+                <label for="reg-email">Email:</label>
+                <input type="email" id="reg-email" name="reg-email" required />
+
+                <label for="reg-password">Пароль:</label>
+                <input type="password" id="reg-password" name="reg-password" required />
+
+                <label for="reg-confirm">Подтверждение пароля:</label>
+                <input type="password" id="reg-confirm" name="reg-confirm" required />
+
+                <div>
+                    <button type="submit">Зарегистрироваться</button>
+                    <button type="reset" class="reset-btn">Очистить</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Форма авторизации -->
+        <div class="auth-form">
+            <h3>🔐 Авторизация</h3>
+            <form action="#" method="post">
+                <label for="login-email">Email или имя пользователя:</label>
+                <input type="text" id="login-email" name="login-email" required />
+
+                <label for="login-password">Пароль:</label>
+                <input type="password" id="login-password" name="login-password" required />
+
+                <div>
+                    <button type="submit">Войти</button>
+                    <button type="reset" class="reset-btn">Очистить</button>
+                </div>
+            </form>
+            <p style="font-size: 12px; margin-top: 10px; text-align: center;">
+                <a href="#">Забыли пароль?</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="top-link">
+        <a href="#top">Наверх ↑</a>
+    </div>
+
+    <footer>
+        <p>Футер</p>
+    </footer>
+</body>
+</html>

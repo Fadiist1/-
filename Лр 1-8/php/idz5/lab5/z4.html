@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <!-- Мета-теги по требованию п.7 общего задания -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лабораторная работа 5, Задание 4, Вариант 1 - Форма и Микросетка товара">
+    <meta name="keywords" content="HTML, CSS, Flexbox, Вариант 1, Микросетка, Карточка товара, Букет">
+    <!-- Номер варианта в заголовке (п.7) -->
+    <title>Вариант №1 - Задание 4 (Микросетки)</title>
+    <!-- Подключение внешнего файла CSS (п.7 задания) -->
+    <link rel="stylesheet" href="z4.css">
+</head>
+<body>
+
+    <!-- Шапка шаблона с ЛОГОТИПОМ и горизонтальным меню (п.3 общего задания) -->
+    <header class="header">
+        <div class="logo">FLOWERS_SHOP</div>
+        <nav class="navigation">
+            <ul>
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">Букеты</a></li>
+                <li><a href="#">Доставка</a></li>
+                <li><a href="#">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+
+        <!-- ==================================================================
+             ЗАДАНИЕ 4, ЧАСТЬ 1: Пользовательская форма (по макету image_0.png)
+             ================================================================== -->
+        <section class="section-form block-color-1">
+            <!-- Блок закрашен (п.6) -->
+            <div class="container">
+                <h2 class="form-title">Форма обратной связи</h2>
+
+                <!-- Использование семантического тега <form> (п.2 общего задания) -->
+                <form action="#" method="post" class="feedback-form">
+
+                    <div class="form-group">
+                        <label for="email">Ваш email:</label>
+                        <input type="email" id="email" name="email" placeholder="Введите ваш эл. адрес" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" placeholder="Введите ваше имя" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Текст сообщения:</label>
+                        <!-- Гибкий контент (textarea) (п.5 общего задания) -->
+                        <textarea id="message" name="message" rows="5" placeholder="Оставьте свое сообщение"></textarea>
+                    </div>
+
+                    <!-- Стилизация кнопки Отправить (по макету) -->
+                    <button type="submit" class="submit-btn">Отправить сообщение</button>
+
+                    <!-- Чекбокс согласия -->
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="agree" required checked>
+                        <label for="agree">
+                            Я согласен на обработку моих персональных данных в соответствии с
+                            <a href="#">Условиями</a>, а также ознакомлен и согласен с
+                            <a href="#">договором-оферты</a>
+                        </label>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- ==================================================================
+             ЗАДАНИЕ 4, ЧАСТЬ 2: Микросетка (Карточка товара по макету image_1.png)
+             Используется технология Flexbox (п.1 общего задания)
+             ================================================================== -->
+        <section class="section-product block-color-2">
+            <!-- Блок закрашен (п.6) -->
+            <div class="container">
+                <h2 class="grid-title">Микросетка: Карточка товара</h2>
+
+                <!-- Использование семантического тега <article> для товара (п.2 общего задания) -->
+                <article class="product-card">
+
+                    <!-- ЛЕВАЯ КОЛОНКА СЕТКИ: Изображение -->
+                    <div class="product-gallery">
+                        <!-- Гибкое изображение (п.5 общего задания) -->
+                        <!-- Замените url на путь к файлу, если он есть -->
+                        <img src="image_1.png" alt="Весенний букет" class="product-main-image">
+                    </div>
+
+                    <!-- ПРАВАЯ КОЛОНКА СЕТКИ: Информация и выбор -->
+                    <div class="product-details">
+
+                        <!-- Заголовок и артикул -->
+                        <header class="product-header">
+                            <h1 class="product-title">Весенний букет</h1>
+                            <div class="product-meta">
+                                <span class="sku">Артикул 1128</span>
+                                <span class="stock status-ok">✔ Есть в наличии</span>
+                            </div>
+                        </header>
+
+                        <!-- Размеры -->
+                        <div class="product-sizes">
+                            <h4 class="details-label">Размеры:</h4>
+                            <div class="size-options">
+                                <button class="size-btn">XS</button>
+                                <button class="size-btn active">S</button>
+                                <button class="size-btn">M</button>
+                                <button class="size-btn">L</button>
+                                <button class="size-btn">XL</button>
+                            </div>
+                            <a href="#" class="view-link">Посмотрите, как букет выглядит в руках ></a>
+                        </div>
+
+                        <!-- Параметры (Высота/Диаметр) с использованием иконок-картинок -->
+                        <div class="product-params">
+                            <div class="param-item">
+                                <span class="param-icon">
+                                    <!-- Гибкое изображение иконки (п.5) -->
+                                    <img src="image_2.png" alt="Иконка высоты">
+                                </span>
+                                <div class="param-text">
+                                    <span class="param-name">Высота</span>
+                                    <span class="param-value">30 см</span>
+                                </div>
+                            </div>
+                            <div class="param-item">
+                                <span class="param-icon">
+                                    <!-- Гибкое изображение иконки (п.5) -->
+                                    <img src="image_3.png" alt="Иконка диаметра">
+                                </span>
+                                <div class="param-text">
+                                    <span class="param-name">Диаметр</span>
+                                    <span class="param-value">20 см</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Описание -->
+                        <div class="product-description">
+                            <h4 class="details-label">Описание:</h4>
+                            <ul class="composition-list">
+                                <li>9 шт. желтых тюльпанов</li>
+                                <li>7 шт. ирисов</li>
+                                <li>3 шт. белых фрезий</li>
+                                <li>3 шт. роз "Пенни лейн"</li>
+                                <li>6 шт. листьев спатифилума широкого</li>
+                            </ul>
+                        </div>
+
+                        <!-- Блок цены и покупки -->
+                        <footer class="product-actions">
+                            <div class="price-block">
+                                <span class="current-price">1010 грн</span>
+                                <span class="old-price">1250 грн</span>
+                            </div>
+
+                            <div class="purchase-row">
+                                <div class="quantity-controls">
+                                    <input type="number" value="1" min="1" class="qty-input">
+                                </div>
+                                <button class="order-btn">ЗАКАЗАТЬ</button>
+                            </div>
+                        </footer>
+
+                    </div> <!-- /.product-details -->
+                </article> <!-- /.product-card -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Подвал шаблона с БЛОКОМ КОПИРАЙТ и ссылками на соцсети (п.4 общего задания) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

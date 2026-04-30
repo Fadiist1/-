@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вариант 1</title>
+    <style>
+        .container {
+            display: grid;
+            gap: 10px;
+            grid-template-columns: 1fr 2fr 1fr;
+        }
+
+        header, footer {
+            grid-column: 1 / -1;
+            background: #e76f51;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box {
+            background: #f4a261;
+            padding: 20px;
+            text-align: center;
+            color: black;
+            font-weight: bold;
+        }
+
+        header, footer {
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Брейкпоинт для планшетов: 2 колонки */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .b5 {
+                grid-column: 1 / 2;
+            }
+
+            .b6 {
+                grid-column: 2 / 3;
+            }
+        }
+
+        /* Брейкпоинт для телефонов: 1 колонка */
+        @media (max-width: 480px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>ШАПКА</header>
+        <!-- Блок 1 занимает 1fr в сетке 1fr 2fr 1fr -->
+        <div class="box b1">1</div>
+        <!-- Блок 4 растянут на 3 строки вертикально -->
+        <div class="box b4" style="grid-row: span 3;">4</div>
+        <div class="box b5">5</div>
+        <div class="box b2">2</div>
+        <!-- Блок 6 растянут на 2 строки вертикально -->
+        <div class="box b6" style="grid-row: span 2;">6</div>
+        <div class="box b3">3</div>
+        <footer>ПОДВАЛ</footer>
+    </div>
+
+</body>
+</html>

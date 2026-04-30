@@ -1,0 +1,11 @@
+/* Подключение нестандартных шрифтов */
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto&family=Lobster&family=Montserrat&display=swap");
+
+h1 {
+  font-family: "Lobster", cursive;
+}
+
+h2 {
+  font-family: "Montserrat", sans-serif;
+}

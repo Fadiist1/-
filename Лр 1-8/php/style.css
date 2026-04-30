@@ -1,0 +1,136 @@
+/* =========================
+   CSS СИНТАКСИС И КОММЕНТАРИИ
+   Автор: Студент
+========================= */
+
+/* Импорт другого CSS файла */
+@import url("import.css");
+
+/* Универсальный селектор */
+* {
+  box-sizing: border-box;
+}
+
+/* Селектор тега */
+body {
+  font-family: "Roboto", sans-serif;
+  background: linear-gradient(120deg, #e6f2ff, #ffffff);
+  margin: 2rem;
+}
+
+/* Селектор класса */
+.top-link {
+  margin-top: 30px;
+}
+
+/* Селектор ID */
+#top {
+  scroll-behavior: smooth;
+}
+
+/* Дочерний селектор */
+ul > li {
+  color: #333;
+}
+
+/* Соседний селектор */
+h2 + p {
+  font-style: italic;
+}
+
+/* Атрибутный селектор */
+a[target="_blank"] {
+  color: purple;
+}
+
+/* Псевдокласс */
+a:hover {
+  color: red;
+  text-decoration: underline;
+  transition: 0.3s;
+}
+
+/* Псевдоэлемент */
+p::first-letter {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Таблица */
+table {
+  border-collapse: collapse;
+  width: 70%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Стили ячеек */
+th,
+td {
+  border: 1px solid #aaa;
+  padding: 10px;
+}
+
+/* Чередование строк */
+tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+/* Стили изображений */
+img {
+  width: 250px;
+  border-radius: 20px;
+  border: 3px solid #555;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.5s;
+}
+
+/* Трансформация */
+img:hover {
+  transform: scale(1.1) rotate(2deg);
+}
+
+/* Стили списков */
+ul {
+  list-style-image: url("marker.png");
+}
+
+/* Стили формы */
+input,
+select,
+textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  width: 250px;
+}
+
+/* Кнопки */
+input[type="submit"],
+input[type="reset"] {
+  background: #0077ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background: #0055cc;
+}
+
+/* Анимация */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+h1 {
+  animation: pulse 3s infinite;
+}
